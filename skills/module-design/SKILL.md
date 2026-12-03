@@ -1,6 +1,6 @@
 ---
 name: module-design
-description: Use whenever writing code, writing tests, designing architecture or modules, refactoring, or reviewing code, to enforce module boundaries, public interfaces, dependency direction, cohesion, coupling, information hiding, and black-box tests that use only public interfaces.
+description: Use whenever writing code, writing tests, designing architecture or modules, or refactoring code, to enforce module boundaries, public interfaces, dependency direction, cohesion, coupling, information hiding, and black-box tests that use only public interfaces.
 user-invocation: false
 ---
 
